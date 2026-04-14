@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mersal Chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat">
+
+  <div id="messages" class="messages"></div>
+
+  <div id="replyBox" class="reply-box"></div>
+
+  <div class="input-area">
+    <input id="msg" placeholder="اكتب رسالة أو /command">
+    <button onclick="send()">➤</button>
+  </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
